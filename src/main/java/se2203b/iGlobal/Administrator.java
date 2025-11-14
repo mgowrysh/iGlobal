@@ -3,8 +3,9 @@ package se2203b.iGlobal;
 import javafx.beans.property.*;
 import java.util.Date;
 /**
- * @author Abdelkader Ouda
- */
+ * @author Mayuri Gowryshankar
+ *
+ * */
 public class Administrator extends IGlobalUser {
     private ObjectProperty<Date> dateCreated;
 

@@ -12,7 +12,7 @@ import javafx.stage.Stage;
 /**
  * FXML Controller class
  *
- * @author Abdelkader
+ * @author Mayuri Gowryshankar
  */
 public class AboutController {
 

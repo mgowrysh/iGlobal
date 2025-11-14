@@ -12,7 +12,7 @@ import javafx.fxml.Initializable;
 import javafx.scene.control.Label;
 
 /**
- * @author Abdelkader Ouda
+ * @author Mayuri Gowryshankar
  */
 public class AlertController implements Initializable {
 

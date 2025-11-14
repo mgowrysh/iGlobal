@@ -10,7 +10,7 @@ import java.util.List;
 import java.util.Random;
 
 /**
- * @author Abdelkader Ouda
+ * @author Mayuri Gowryshankar
  */
 public class AdministratorTableAdapter implements DataStore {
     private Connection connection;

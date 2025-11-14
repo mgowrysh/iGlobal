@@ -4,7 +4,7 @@ import java.sql.SQLException;
 import java.util.List;
 
 /**
- * @author Abdelkader Ouda
+ * @author Mayuri Gowryshankar
  */
 public interface DataStore {
     // Add new data record

@@ -13,7 +13,7 @@ import java.sql.SQLException;
 import java.util.ResourceBundle;
 
 /**
- * @author Abdelkader Ouda
+ * @author Mayuri Gowryshankar
  */
 public class LoginController implements Initializable {
     @FXML

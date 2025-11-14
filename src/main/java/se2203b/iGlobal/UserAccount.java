@@ -2,7 +2,7 @@ package se2203b.iGlobal;
 
 import javafx.beans.property.*;
 /**
- * @author Abdelkader Ouda
+ * @author Mayuri Gowryshankar
  */
 public class UserAccount {
     private StringProperty userAccountName;

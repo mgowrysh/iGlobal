@@ -12,7 +12,7 @@ import java.sql.SQLException;
 import java.util.Random;
 import java.util.ResourceBundle;
 /**
- * @author Abdelkader Ouda
+ * @author Mayuri Gowryshankar
  */
 public class ChangePasswordController implements Initializable {
 
